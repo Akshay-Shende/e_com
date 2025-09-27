@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Core.Interfaces.Entities
+{
+    public interface IDeletable
+    {
+        public DateTimeOffset? DeletedOn { get; set; }
+        public long?           DeletedBy { get; set; }
+    }
+}

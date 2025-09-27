@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Core.Interfaces.Entities
+{
+    public interface IUpdatable
+    {
+        public DateTimeOffset? UpdatedOn { get; set; }
+        public long?           UpdatedBy { get; set; }
+    }
+}
